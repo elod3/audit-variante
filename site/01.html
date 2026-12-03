@@ -581,13 +581,10 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
 /* ═══════════ campanie: heroul „Audit 20 min + Planificator” ═══════════ */
 .hero-grid{align-items:center}
 .hero-copy{position:relative;z-index:2}
-.hero-kicker{display:flex;align-items:center;gap:.7rem;margin:0 0 1.5rem;
-  font-family:Poppins,sans-serif;font-size:.63rem;letter-spacing:.22em;text-transform:uppercase;
-  color:var(--ink-3)}
-.hero-kicker i{display:block;width:26px;height:1px;background:var(--line);flex:0 0 auto}
 .hero-sub b{color:var(--ink)}
 .hero-cta{margin-top:1.7rem}
-.hero-autori{margin-top:1.5rem}
+.hero-cui{margin-top:1.4rem;max-width:46ch;padding-left:.9rem;
+  border-left:2px solid var(--brand-deep);font-size:.95rem;line-height:1.5;color:var(--ink-2)}
 
 /* cota de pe planșă, sub titlu: elementul care ține minte pagina */
 .cota{display:flex;align-items:center;gap:.7rem;margin-top:1rem;max-width:22rem}
@@ -621,13 +618,13 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
   filter:drop-shadow(0 24px 34px rgba(22,21,27,.3)) drop-shadow(0 4px 8px rgba(22,21,27,.14))}
 .duo .book .b3{transform:rotateY(19deg) rotateX(2deg) rotate(-5deg)}
 @media (max-width:920px){
-  #hero{padding-top:1.6rem}
+  #hero{padding-top:1.9rem}
   .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
   .hero-copy{display:contents}
-  .hero-kicker{order:1;margin-bottom:1rem}.hero-grid h1{order:2}
-  .cota{order:3;margin-top:.8rem}.hero-sub{order:4;margin-top:1rem}
-  .duo{order:5;margin:.9rem 0 0;padding:0;min-height:0}
-  .hero-cta{order:6;margin-top:1rem}.hero-autori{order:7;margin-top:1.1rem}
+  .hero-grid h1{order:1}
+  .cota{order:2;margin-top:.8rem}.hero-sub{order:3;margin-top:1rem}
+  .duo{order:4;margin:.9rem 0 0;padding:0;min-height:0}
+  .hero-cta{order:5;margin-top:1rem}.hero-cui{order:6;margin-top:1.2rem}
   .duo .alin{width:min(68%,272px);margin-right:5%}
   .duo .book{width:min(40%,152px);left:0;bottom:9%}
   .duo .alin figcaption{padding:.55rem .15rem .62rem}
@@ -639,8 +636,6 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
   .duo .circle{width:min(78%,270px)}}
 
 /* ---------- secțiunea auditului ---------- */
-.audit-cui{margin-top:.9rem;font-size:1rem;line-height:1.55;color:var(--ink-2);max-width:56ch;
-  padding-left:.9rem;border-left:2px solid var(--brand-deep)}
 .audit-how{display:grid;grid-template-columns:1.25fr .75fr;gap:1.2rem;margin-top:1.6rem;
   align-items:center}
 @media (max-width:880px){.audit-how{grid-template-columns:1fr}}
@@ -770,21 +765,18 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
 <section class="sec vh-01" id="hero">
   <div class="wrap">
     <div class="copy">
-      <p class="kick"><span>Inhabit Studio</span><i></i><span>Buildwise</span></p>
       <h1>Audit 20 min<br>+ Planificator.</h1>
       <div class="cota"><span><i></i><b></b><i></i></span><em>20:00</em></div>
-      <p class="sub">Douăzeci de minute cu <b>arh. Alin George Ionescu</b>, ca să vedeți în ce etapă
-        ești și cum te poate ajuta. Plus caietul de 60 de pagini care îți pune casa pe hârtie.</p>
+      <p class="sub">Împreună cu <b>arh. Alin George Ionescu</b> vedem în ce etapă ești și cum te putem ajuta: nu e o sesiune de consultanță, ci una de cunoaștere. Plus <b>Planificatorul Casei Tale</b>, caietul de exerciții care îți limpezește cum vrei să locuiești, spațiile de care ai nevoie și prioritățile bugetului.</p>
       <div class="cta">
         <a class="btn b1" href="#">Cumpără · 250 lei</a>
         <a class="btn b2" href="#">Ce e auditul</a>
       </div>
-      <p class="credit">Creat de arh. Alin Ionescu &amp; arh. Anca Oprea</p>
     </div>
     <div class="duo">
       <figure class="alin">
         <img src="../assets/alin-hero.webp" width="592" height="740" alt="arh. Alin George Ionescu">
-        <figcaption><b>arh. Alin Ionescu</b><em>cele 20 de minute</em></figcaption>
+        <figcaption><b>arh. Alin Ionescu</b></figcaption>
       </figure>
       <div class="book"><img src="https://planificator.inhabitstudio.ro/assets/img/coperta.webp"
         width="635" height="900" alt="Planificatorul Casei Tale"></div>
@@ -808,13 +800,9 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
     </svg>
   </div>
   <div class="wrap stage">
-    <p class="eyebrow rv">Inclus pe durata campaniei</p>
     <h2 class="rv">Douăzeci de minute<br>cu arhitectul.</h2>
-    <p class="lede rv" style="margin-top:1.1rem">Vedem în ce etapă ești și cum te putem ajuta.
-      Nu e o sesiune de consultanță, ci una de cunoaștere: îți prezentăm posibilitățile de
-      colaborare de aici încolo.</p>
-    <p class="audit-cui rv">E pentru cei aflați la început, care au terenul sau sunt în faza de
-      început a proiectării.</p>
+    <p class="lede rv" style="margin-top:1.1rem">Îți prezentăm posibilitățile de colaborare de
+      aici încolo. Uite cum ajungi la ele:</p>
     <div class="audit-how rv" style="margin-top:2rem">
       <ol>
         <li><b>Cumperi Planificatorul.</b></li>
@@ -831,7 +819,6 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
 <section class="sec" id="vis">
   <div class="wrap stage vis-grid">
     <div>
-      <p class="eyebrow rv">Casa potrivită</p>
       <h2 class="rv">Vrei o casă care să se potrivească<br>cu viața și familia ta?</h2>
       <ul class="vis-q">
         <li class="rv">Croită pe nevoile, dorințele și bugetul tău?</li>
@@ -877,7 +864,6 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
   </div>
   <div class="wrap stage">
     <span class="mark" aria-hidden="true">6</span>
-    <p class="eyebrow rv">Capitolul 6 · Buget și optimizări</p>
     <h2 class="rv">8 din 10 familii își depășesc<br>bugetul propus la început.</h2>
     <p class="lede rv bud-goal">Scopul Planificatorului este să te ajute să păstrezi spațiul care
       îți face viața mai bună, să elimini metrii pătrați irosiți și să reduci costurile încă din
@@ -928,7 +914,6 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
   <div class="wrap stage">
     <div class="map-grid">
       <div>
-        <p class="eyebrow rv">Harta etapelor din proces</p>
         <h2 class="rv" style="margin-bottom:1.4rem">Harta de la idei<br>la mutare.</h2>
         <p class="lede rv">Construirea unei case vine cu sute de decizii. Te invităm să pui aceste
           decizii în ordine înainte de proiectare și construcție. Ca să le parcurgi în ordinea
@@ -959,7 +944,6 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
   <div class="wrap stage">
     <div style="display:flex;flex-wrap:wrap;gap:1rem 2rem;justify-content:space-between;align-items:flex-end">
       <div>
-        <p class="eyebrow rv">Pagini reale din caiet</p>
         <h2 class="rv">Răsfoiește planificatorul.</h2>
       </div>
     </div>
@@ -977,7 +961,6 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
 <!-- ════════ 5 · RECENZII ════════ -->
 <section class="sec" id="recenzii">
   <div class="wrap stage">
-    <p class="eyebrow rv">Ce spun clienții noștri</p>
     <h2 class="rv">Oameni care<br>își construiesc casa.</h2>
     <div class="revmarq rv">
       <div class="revs" id="revs"></div>
@@ -998,7 +981,6 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
     </svg>
   </div>
   <div class="wrap stage">
-    <p class="eyebrow rv">Preț</p>
     <div class="price-wrap" style="margin-top:1.4rem">
       <div class="price-card rv">
         <p class="price-lead">Pregătește prima versiune a casei tale: nevoile, prioritățile,
@@ -1043,7 +1025,6 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
     </svg>
   </div>
   <div class="wrap stage">
-    <p class="eyebrow rv">Autorii</p>
     <h2 class="rv">Fă cunoștință<br>cu Anca și Alin.</h2>
     <p class="lede rv" style="margin-top:1.1rem">Coautori ai programului de mentorat <b>Buildwise</b>, prin care îndrumă familiile spre a construi <b>locuințe care consumă puțin, dar oferă mult</b>, amplificând bunăstarea locuirii prin lumină, confort și sănătate.</p>
     <div class="aut rv">
@@ -1088,7 +1069,6 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
     </svg>
   </div>
   <div class="wrap stage">
-    <p class="eyebrow rv">Întrebări</p>
     <h2 class="rv" style="white-space:nowrap;font-size:clamp(1.7rem,3.8vw,2.7rem)">Ce ne întreabă oamenii.</h2>
     <div class="faq rv" id="faqbox"></div>
   </div>
@@ -1104,20 +1084,17 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
         <p style="margin-top:.8rem;max-width:32ch">Birou de arhitectură. Case eficiente energetic, proiectate pe felul în care trăiesc oamenii din ele.</p>
       </div>
       <div>
-        <p class="eyebrow" style="margin-bottom:.7rem">Contact</p>
         <p><a href="https://inhabitstudio.ro/servicii-de-consultanta/">Rezervă o consultanță</a><br>
           <a href="mailto:office@inhabitstudio.ro">office@inhabitstudio.ro</a><br>
           <a href="https://inhabitstudio.ro">inhabitstudio.ro</a></p>
       </div>
       <div>
-        <p class="eyebrow" style="margin-bottom:.7rem">Vânzătorul</p>
         <p class="seller">Inhabit Studio S.R.L.<br>
           CUI 46039637<br>
           Nr. Reg. Com. J33/802/2022<br>
           Sediul: Str. Gh. Lazăr 17, Rădăuți</p>
       </div>
       <div>
-        <p class="eyebrow" style="margin-bottom:.7rem">Documente</p>
         <p><a href="https://planificator.inhabitstudio.ro/termeni.html">Termeni și condiții</a><br>
           <a href="https://planificator.inhabitstudio.ro/confidentialitate.html">Politica de confidențialitate</a><br>
           <a href="https://planificator.inhabitstudio.ro/confidentialitate.html#cookies">Politica de cookies</a></p>
