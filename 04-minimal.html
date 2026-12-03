@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>04 · Minimalism — Audit 20 min + Planificator</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17161A; --ink-2:#6A655C; --paper:#FCFBF8; --line:#E6E1D6; --red:#C8391C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Poppins,sans-serif;font-weight:300}
+.sheet{min-height:100svh;display:flex;flex-direction:column;justify-content:center;
+  padding:clamp(2rem,6vw,5rem) 0}
+.wrap{width:min(1120px,100% - 3rem);margin-inline:auto}
+.top{display:flex;justify-content:space-between;align-items:baseline;
+  border-bottom:1px solid var(--line);padding-bottom:1rem;font-size:.66rem;letter-spacing:.2em;
+  text-transform:uppercase;color:var(--ink-2)}
+h1{margin:clamp(2.4rem,7vw,4.6rem) 0 0;font-family:"Instrument Serif",Georgia,serif;font-weight:400;
+  font-size:clamp(2.8rem,8.4vw,6.4rem);line-height:.96;letter-spacing:-.02em}
+h1 i{font-style:italic;color:var(--ink-2)}
+.row{display:grid;grid-template-columns:1fr auto 1fr;gap:clamp(1.4rem,4vw,3.2rem);
+  align-items:end;margin-top:clamp(2rem,5vw,3.4rem)}
+p.sub{margin:0;font-size:1.02rem;line-height:1.65;color:var(--ink-2);max-width:34ch}
+p.sub b{font-weight:500;color:var(--ink)}
+.mid{position:relative;width:min(34vw,300px)}
+.mid img{display:block;width:100%;height:auto}
+.mid figcaption{margin-top:.8rem;font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--ink-2);text-align:center}
+.side{justify-self:end;text-align:right}
+.book{width:min(16vw,132px);margin-left:auto;display:block}
+.book img{display:block;width:100%;height:auto;box-shadow:0 20px 40px -26px rgba(23,22,26,.6)}
+.cta{display:flex;align-items:center;gap:1.4rem;justify-content:flex-end;margin-top:1.6rem}
+.buy{font-family:Poppins,sans-serif;font-weight:500;font-size:1rem;color:var(--ink);text-decoration:none;
+  border-bottom:1px solid var(--ink);padding-bottom:.25rem;transition:color .25s,border-color .25s}
+.buy:hover{color:var(--red);border-color:var(--red)}
+.ghost{font-size:.9rem;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--line);
+  padding-bottom:.25rem}
+.foot{display:flex;justify-content:space-between;border-top:1px solid var(--line);
+  margin-top:clamp(2.2rem,5vw,3.4rem);padding-top:1rem;font-size:.62rem;letter-spacing:.16em;
+  text-transform:uppercase;color:var(--ink-2)}
+@media (max-width:880px){
+  .row{grid-template-columns:1fr;align-items:start;gap:1.6rem}
+  .mid{width:min(58%,230px);order:-1}
+  .side{justify-self:start;text-align:left}
+  .book{margin-left:0}
+  .cta{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<section class="sheet">
+  <div class="wrap">
+    <div class="top"><span>Inhabit Studio · Buildwise</span><span>Campanie · 20:00</span></div>
+    <h1>Audit 20 min<br><i>+ Planificator.</i></h1>
+    <div class="row">
+      <p class="sub">Douăzeci de minute cu <b>arh. Alin George Ionescu</b>, ca să vedeți în ce etapă
+        ești și cum te poate ajuta. Plus caietul de 60 de pagini care îți pune casa pe hârtie.</p>
+      <figure class="mid" style="margin:0">
+        <img src="assets/alin-cut.webp" width="592" height="606" alt="arh. Alin George Ionescu">
+        <figcaption>arh. Alin Ionescu</figcaption>
+      </figure>
+      <div class="side">
+        <span class="book"><img src="https://planificator.inhabitstudio.ro/assets/img/coperta.webp"
+          alt="Planificatorul Casei Tale"></span>
+        <div class="cta">
+          <a class="ghost" href="#">Ce e auditul</a>
+          <a class="buy" href="#">Cumpără · 250 lei</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot"><span>arh. Alin Ionescu &amp; arh. Anca Oprea</span><span>PDF · 60 pagini</span></div>
+  </div>
+</section>
+</body>
+</html>

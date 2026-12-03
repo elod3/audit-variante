@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>01 · Planșă — Audit 20 min + Planificator</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F0E5; --paper-2:#FBF9F3; --ink:#16151B; --ink-2:#5C574F; --ink-3:#968E82;
+  --brand:#F2C9AC; --red:#E03A1C; --line:#DED6C6;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Poppins,sans-serif;font-weight:500;
+  -webkit-font-smoothing:antialiased}
+/* grila de planșă: desenată, nu decorativă */
+.sheet{position:relative;overflow:hidden;min-height:100svh;display:flex;align-items:center}
+.sheet::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:
+    linear-gradient(to right,rgba(22,21,27,.055) 1px,transparent 1px) 0 0/64px 64px,
+    linear-gradient(to bottom,rgba(22,21,27,.055) 1px,transparent 1px) 0 0/64px 64px}
+.wrap{position:relative;z-index:1;width:min(1080px,100% - 2.6rem);margin-inline:auto;
+  display:grid;grid-template-columns:1.06fr .94fr;gap:1.6rem;align-items:center;padding-block:3rem}
+.kick{display:flex;align-items:center;gap:.7rem;margin:0 0 1.5rem;font-size:.63rem;letter-spacing:.22em;
+  text-transform:uppercase;color:var(--ink-3)}
+.kick i{width:26px;height:1px;background:var(--line)}
+h1{margin:0;font-size:clamp(2.1rem,4.6vw,3.4rem);font-weight:800;line-height:1.02;letter-spacing:-.01em}
+.cota{display:flex;align-items:center;gap:.7rem;margin-top:1rem;max-width:22rem}
+.cota span{position:relative;flex:1;height:9px}
+.cota span b{position:absolute;inset:4px 0 auto;height:1px;background:var(--ink-3);
+  transform:scaleX(0);transform-origin:left;animation:cota 1s cubic-bezier(.2,.75,.25,1) .3s forwards}
+.cota span i{position:absolute;top:0;width:1px;height:9px;background:var(--ink-3);opacity:0;
+  animation:fade .3s ease 1.2s forwards}
+.cota span i:first-child{left:0}.cota span i:last-child{right:0}
+.cota em{font-style:normal;font-size:.68rem;letter-spacing:.2em;color:var(--ink-3)}
+@keyframes cota{to{transform:scaleX(1)}}@keyframes fade{to{opacity:1}}
+p.sub{margin:1.1rem 0 0;font-size:clamp(1.05rem,1.7vw,1.24rem);line-height:1.5;color:var(--ink-2);max-width:44ch}
+p.sub b{color:var(--ink);font-weight:700}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.7rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:.95rem 1.7rem;border-radius:999px;
+  font-weight:700;font-size:1rem;text-decoration:none;transition:transform .25s,box-shadow .25s}
+.b1{background:var(--red);color:#fff;box-shadow:0 10px 30px -10px rgba(224,58,28,.7)}
+.b1:hover{transform:translateY(-2px);box-shadow:0 16px 40px -12px rgba(224,58,28,.8)}
+.b2{background:var(--paper-2);color:var(--ink);border:1px solid var(--line)}
+.b2:hover{transform:translateY(-2px)}
+.credit{margin:1.5rem 0 0;font-size:.63rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.duo{position:relative;min-height:min(74vw,440px)}
+.circle{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);width:min(96%,430px);
+  aspect-ratio:1;border-radius:50%;background:var(--brand);animation:resp 9s ease-in-out infinite}
+@keyframes resp{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.045)}}
+.alin{position:relative;z-index:1;margin:0 0 0 auto;width:min(86%,392px)}
+.alin img{display:block;width:100%;height:auto;filter:drop-shadow(0 26px 30px rgba(22,21,27,.22))}
+.alin figcaption{position:absolute;right:-3%;bottom:18%;background:var(--paper-2);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;box-shadow:0 14px 28px -20px rgba(22,21,27,.6)}
+.alin b{display:block;font-size:.74rem;font-weight:700}
+.alin em{display:block;font-style:normal;font-size:.54rem;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--ink-3);margin-top:.15rem}
+.book{position:absolute;left:0;bottom:0;z-index:2;width:min(38%,168px);
+  filter:drop-shadow(0 24px 34px rgba(22,21,27,.3));animation:plut 7s ease-in-out infinite}
+.book img{display:block;width:100%;height:auto;transform:rotate(-5deg)}
+@keyframes plut{0%,100%{translate:0 0}50%{translate:0 -10px}}
+@media (max-width:920px){
+  .wrap{grid-template-columns:1fr;gap:0;padding-block:2rem}
+  .copy{display:contents}
+  .kick{order:1}h1{order:2}.cota{order:3}p.sub{order:4}
+  .duo{order:5;min-height:0;margin-top:1rem}
+  .cta{order:6;margin-top:1rem}.credit{order:7}
+  .alin{width:min(66%,268px);margin-right:6%}.circle{width:min(80%,330px)}
+  .book{width:min(32%,124px);left:2%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<section class="sheet">
+  <div class="wrap">
+    <div class="copy">
+      <p class="kick"><span>Inhabit Studio</span><i></i><span>Buildwise</span></p>
+      <h1>Audit 20 min<br>+ Planificator.</h1>
+      <div class="cota"><span><i></i><b></b><i></i></span><em>20:00</em></div>
+      <p class="sub">Douăzeci de minute cu <b>arh. Alin George Ionescu</b>, ca să vedeți în ce etapă
+        ești și cum te poate ajuta. Plus caietul de 60 de pagini care îți pune casa pe hârtie.</p>
+      <div class="cta">
+        <a class="btn b1" href="#">Cumpără · 250 lei</a>
+        <a class="btn b2" href="#">Ce e auditul</a>
+      </div>
+      <p class="credit">Creat de arh. Alin Ionescu &amp; arh. Anca Oprea</p>
+    </div>
+    <div class="duo">
+      <span class="circle"></span>
+      <figure class="alin">
+        <img src="assets/alin-cut.webp" width="592" height="606" alt="arh. Alin George Ionescu">
+        <figcaption><b>arh. Alin Ionescu</b><em>cele 20 de minute</em></figcaption>
+      </figure>
+      <div class="book"><img src="https://planificator.inhabitstudio.ro/assets/img/coperta.webp"
+        width="635" height="900" alt="Planificatorul Casei Tale"></div>
+    </div>
+  </div>
+</section>
+</body>
+</html>

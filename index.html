@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Heroul campaniei — variante de stil</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16151B;--ink-2:#5C574F;--ink-3:#968E82;--paper:#F4F0E5;--paper-2:#FBF9F3;--line:#DED6C6;--red:#E03A1C}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Poppins,sans-serif;font-weight:300}
+.wrap{width:min(1080px,100% - 2.4rem);margin-inline:auto;padding-block:clamp(2rem,5vw,4rem)}
+.head{border-bottom:1px solid var(--line);padding-bottom:1.4rem}
+.kick{margin:0;font-size:.64rem;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3)}
+h1{margin:.8rem 0 0;font-weight:800;font-size:clamp(1.8rem,4vw,2.8rem);line-height:1.05;letter-spacing:-.01em}
+.lede{margin:.9rem 0 0;max-width:62ch;line-height:1.6;color:var(--ink-2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:1.2rem;margin-top:2rem}
+.card{display:flex;flex-direction:column;background:var(--paper-2);border:1px solid var(--line);
+  border-radius:18px;overflow:hidden;text-decoration:none;color:inherit;
+  transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-3px);box-shadow:0 26px 50px -34px rgba(22,21,27,.7)}
+.thumb{aspect-ratio:16/10;border-bottom:1px solid var(--line);position:relative;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.thumb .no{position:absolute;left:0;top:0;background:var(--ink);color:#fff;font-weight:700;
+  font-size:.7rem;letter-spacing:.1em;padding:.3rem .6rem}
+.body{padding:1rem 1.1rem 1.2rem}
+.body h2{margin:0;font-size:1.05rem;font-weight:700}
+.body p{margin:.45rem 0 0;font-size:.86rem;line-height:1.5;color:var(--ink-2)}
+.links{display:flex;gap:.6rem;margin-top:.9rem}
+.links a{flex:1;text-align:center;padding:.55rem .6rem;border-radius:999px;font-size:.8rem;font-weight:500;text-decoration:none;background:var(--ink);color:#fff;transition:transform .2s}
+.links a.alt{background:transparent;color:var(--ink-2);border:1px solid var(--line)}
+.links a:hover{transform:translateY(-2px)}
+.card{cursor:default}
+.card:hover{transform:none;box-shadow:none}
+.thumb{display:block;text-decoration:none}
+.thumb:hover img{transform:scale(1.02)}
+.thumb img{transition:transform .35s}
+.body .tag{display:inline-block;margin-top:.7rem;font-size:.6rem;font-weight:500;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--ink-3)}
+.note{margin-top:2.4rem;padding:1.2rem 1.3rem;border:1px solid var(--line);border-radius:18px;
+  background:var(--paper-2);font-size:.92rem;line-height:1.6;color:var(--ink-2)}
+.note a{color:var(--red)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="head">
+    <p class="kick">Inhabit Studio · Buildwise · campanie</p>
+    <h1>Heroul campaniei, în cinci limbaje de design</h1>
+    <p class="lede">Același conținut — titlu, cele 20 de minute, Alin, caietul, butonul de cumpărare —
+      desenat în cinci stiluri diferite. Deschide-le pe rând și spune care îți place; apoi îl ducem
+      pe cel ales în pagina reală. „Cu tot site-ul” îți arată heroul lipit peste pagina adevărată a campaniei, ca să vezi cum se leagă cu ce vine dedesubt. Ce înseamnă fiecare stil, cu exemple, e în <a href="limbaje.html">nota cu limbaje de design</a>.</p>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <a class="thumb" href="site/01.html"><span class="no">01</span><img src="capturi/01.png" alt=""></a>
+      <span class="body"><h2>Planșă</h2>
+        <p>Hârtie, grilă de desen tehnic, cotă sub titlu. Limbajul meseriei lui, fără ornamente.</p>
+        <span class="tag">Editorial · Swiss · arhitectural</span>
+        <span class="links"><a href="site/01.html">Cu tot site-ul</a><a class="alt" href="01-plansa.html">Doar heroul</a></span></span>
+    </div>
+    <div class="card">
+      <a class="thumb" href="site/02.html"><span class="no">02</span><img src="capturi/02.png" alt=""></a>
+      <span class="body"><h2>Neobrutalism</h2>
+        <p>Contur negru gros, umbre dure deplasate, culori plate. Strigă, nu șoptește.</p>
+        <span class="tag">Neobrutalism</span>
+        <span class="links"><a href="site/02.html">Cu tot site-ul</a><a class="alt" href="02-neobrutalism.html">Doar heroul</a></span></span>
+    </div>
+    <div class="card">
+      <a class="thumb" href="site/03.html"><span class="no">03</span><img src="capturi/03.png" alt=""></a>
+      <span class="body"><h2>Sticlă</h2>
+        <p>Fotografie mare dedesubt, panouri translucide cu blur deasupra. Scump și calm.</p>
+        <span class="tag">Glassmorphism</span>
+        <span class="links"><a href="site/03.html">Cu tot site-ul</a><a class="alt" href="03-sticla.html">Doar heroul</a></span></span>
+    </div>
+    <div class="card">
+      <a class="thumb" href="site/04.html"><span class="no">04</span><img src="capturi/04.png" alt=""></a>
+      <span class="body"><h2>Minimalism</h2>
+        <p>Mult gol, un titlu cu serife, trei linii. Galerie de artă, nu magazin.</p>
+        <span class="tag">Minimalism editorial</span>
+        <span class="links"><a href="site/04.html">Cu tot site-ul</a><a class="alt" href="04-minimal.html">Doar heroul</a></span></span>
+    </div>
+    <div class="card">
+      <a class="thumb" href="site/05.html"><span class="no">05</span><img src="capturi/05.png" alt=""></a>
+      <span class="body"><h2>Maximalism</h2>
+        <p>Colaj, bandă rulantă, pete de culoare, poze decupate. Energie, zgomot, tinerețe.</p>
+        <span class="tag">Maximalism · colaj</span>
+        <span class="links"><a href="site/05.html">Cu tot site-ul</a><a class="alt" href="05-maximalism.html">Doar heroul</a></span></span>
+    </div>
+  </div>
+  <p class="note"><b>Cum le citești:</b> uită-te întâi pe telefon, cu ochiul mijit, la ce vezi în
+    prima secundă. Dacă primul lucru nu e „Audit 20 min” și fața lui Alin, stilul nu-și face treaba,
+    oricât de frumos ar fi.</p>
+</div>
+</body>
+</html>

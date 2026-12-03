@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>05 · Maximalism — Audit 20 min + Planificator</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#140F0C; --paper:#F7EFE1; --red:#E03A1C; --sun:#F2C9AC; --deep:#1F3D34; --amber:#F5C542}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Poppins,sans-serif;overflow-x:hidden}
+.sheet{position:relative;min-height:100svh;display:flex;align-items:center;padding:2.4rem 0;isolation:isolate}
+.blob{position:absolute;border-radius:50%;filter:blur(2px);z-index:0}
+.b-1{width:52vw;height:52vw;max-width:620px;max-height:620px;background:var(--sun);left:-10vw;top:-12vw}
+.b-2{width:34vw;height:34vw;max-width:400px;max-height:400px;background:var(--deep);right:-6vw;bottom:-10vw;opacity:.9}
+.b-3{width:16vw;height:16vw;max-width:190px;max-height:190px;background:var(--amber);right:24%;top:6%}
+.stripes{position:absolute;inset:0;z-index:0;opacity:.14;
+  background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 13px)}
+.wrap{position:relative;z-index:2;width:min(1120px,100% - 2.4rem);margin-inline:auto;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.copy{min-width:0}
+.ribbon{display:inline-block;background:var(--ink);color:var(--paper);font-weight:800;font-size:.72rem;
+  letter-spacing:.16em;text-transform:uppercase;padding:.42rem 1rem;rotate:-2.5deg;margin-bottom:1rem}
+h1{margin:0;font-family:"Archivo Black",sans-serif;font-size:clamp(2.6rem,7.4vw,5.4rem);line-height:.88;
+  letter-spacing:-.03em;text-transform:uppercase}
+h1 .o{color:transparent;-webkit-text-stroke:2px var(--ink)}
+h1 .hl{background:var(--red);color:#fff;padding:0 .1em;rotate:-1.4deg;display:inline-block}
+.scroller{overflow:hidden;min-width:0;margin:1rem 0;border-block:2px solid var(--ink);padding:.3rem 0;background:var(--amber)}
+.scroller ul{display:flex;gap:2rem;margin:0;padding:0;list-style:none;width:max-content;
+  animation:slide 22s linear infinite}
+.scroller li{font-weight:800;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+@keyframes slide{to{transform:translateX(-50%)}}
+p.sub{margin:1rem 0 0;font-size:1.06rem;line-height:1.5;max-width:40ch;font-weight:400}
+p.sub b{font-weight:800}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;align-items:center}
+.btn{display:inline-block;padding:1rem 1.8rem;font-weight:800;text-decoration:none;font-size:1.05rem;
+  border:2px solid var(--ink);transition:translate .15s,box-shadow .15s}
+.b1{background:var(--red);color:#fff;box-shadow:6px 6px 0 var(--ink);border-radius:999px}
+.b1:hover{translate:3px 3px;box-shadow:2px 2px 0 var(--ink)}
+.b2{background:transparent;color:var(--ink);border-radius:999px}
+.collage{position:relative;aspect-ratio:1/1.06}
+.collage img{display:block}
+.alin{position:absolute;inset:auto 6% 0 6%;z-index:3}
+.alin img{width:100%;height:auto;filter:drop-shadow(0 20px 0 rgba(20,15,12,.12))}
+.frame{position:absolute;border:3px solid var(--ink);background:#fff;padding:6px;z-index:4;
+  box-shadow:8px 8px 0 rgba(20,15,12,.22)}
+.f1{width:36%;left:-4%;top:8%;rotate:-6deg}
+.f2{width:30%;right:-3%;top:34%;rotate:5deg}
+.f1 img,.f2 img{width:100%;height:auto}
+.disc{position:absolute;right:4%;top:2%;z-index:5;width:92px;height:92px;border-radius:50%;
+  background:var(--deep);color:#fff;display:grid;place-items:center;text-align:center;font-weight:800;
+  font-size:.74rem;line-height:1.15;rotate:-10deg;animation:pop 4.2s ease-in-out infinite}
+@keyframes pop{0%,100%{scale:1}50%{scale:1.07}}
+@media (max-width:920px){
+  .wrap{grid-template-columns:1fr;gap:0}
+  .copy{display:contents}
+  .ribbon{order:1;justify-self:start}h1{order:2}.scroller{order:3}p.sub{order:4}
+  .collage{order:5;aspect-ratio:1/.92;margin-top:1.2rem}
+  .cta{order:6}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<section class="sheet">
+  <span class="stripes"></span>
+  <span class="blob b-1"></span><span class="blob b-2"></span><span class="blob b-3"></span>
+  <div class="wrap">
+    <div class="copy">
+      <span class="ribbon">Inclus pe durata campaniei</span>
+      <h1><span class="o">Audit</span> <span class="hl">20 min</span><br>+ Planificator</h1>
+      <div class="scroller"><ul>
+        <li>Clarificare nevoi</li><li>Alegerea terenului</li><li>Optimizare buget</li><li>Suprafață eficientă</li>
+        <li>Clarificare nevoi</li><li>Alegerea terenului</li><li>Optimizare buget</li><li>Suprafață eficientă</li>
+      </ul></div>
+      <p class="sub">Douăzeci de minute cu <b>arh. Alin George Ionescu</b>: în ce etapă ești și cum
+        te poate ajuta. Plus caietul de 60 de pagini.</p>
+      <div class="cta">
+        <a class="btn b1" href="#">Cumpără · 250 lei</a>
+        <a class="btn b2" href="#">Ce e auditul</a>
+      </div>
+    </div>
+    <div class="collage">
+      <span class="disc">20<br>MIN</span>
+      <div class="frame f1"><img src="https://planificator.inhabitstudio.ro/assets/img/foaie-05.webp" alt="Pagină din Planificator"></div>
+      <div class="frame f2"><img src="https://planificator.inhabitstudio.ro/assets/img/coperta.webp" alt="Planificatorul Casei Tale"></div>
+      <figure class="alin" style="margin:0"><img src="assets/alin-cut.webp" alt="arh. Alin George Ionescu"></figure>
+    </div>
+  </div>
+</section>
+</body>
+</html>
