@@ -41,8 +41,11 @@ p.sub b{font-weight:600;color:var(--ink)}
   padding:.35rem .8rem;font-size:.66rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;
   color:rgba(20,19,15,.66)}
 .right{position:relative;display:grid;place-items:end center;min-height:min(78vw,480px)}
-.alin{position:relative;z-index:1;margin:0;width:min(88%,400px)}
-.alin img{display:block;width:100%;height:auto;filter:drop-shadow(0 30px 40px rgba(20,19,15,.4))}
+.alin{position:relative;z-index:1;margin:0;width:min(84%,370px);background:var(--glass);
+  backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);
+  border:1px solid var(--line);border-radius:24px;padding:10px;
+  box-shadow:0 34px 70px -36px rgba(20,19,15,.75)}
+.alin img{display:block;width:100%;height:auto;border-radius:16px}
 .float{position:absolute;z-index:3;background:var(--glass);backdrop-filter:blur(18px) saturate(1.4);
   -webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid var(--line);border-radius:18px;
   padding:.7rem .9rem;box-shadow:0 20px 44px -28px rgba(20,19,15,.8)}
@@ -55,7 +58,7 @@ p.sub b{font-weight:600;color:var(--ink)}
 @media (max-width:920px){
   .wrap{grid-template-columns:1fr;gap:1.2rem;padding-block:2rem}
   .right{order:-1;min-height:0}
-  .alin{width:min(62%,250px)}
+  .alin{width:min(60%,236px)}
   .f-book{width:min(38%,130px)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
@@ -65,7 +68,7 @@ p.sub b{font-weight:600;color:var(--ink)}
   <div class="bg"><img src="https://planificator.inhabitstudio.ro/assets/img/coperta.webp" alt=""></div>
   <div class="wrap">
     <div class="right">
-      <figure class="alin"><img src="assets/alin-cut.webp" width="592" height="606" alt="arh. Alin George Ionescu"></figure>
+      <figure class="alin"><img src="assets/alin-hero.webp" width="592" height="740" alt="arh. Alin George Ionescu"></figure>
       <div class="float f-name"><b>arh. Alin Ionescu</b><small>cele 20 de minute</small></div>
       <div class="float f-book"><img src="https://planificator.inhabitstudio.ro/assets/img/coperta.webp" alt="Planificatorul Casei Tale"></div>
     </div>

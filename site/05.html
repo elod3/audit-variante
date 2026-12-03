@@ -607,26 +607,25 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
 
 /* Alin mare + caietul mic, amândoi sus */
 .duo{position:relative;display:block;padding:1.4rem 0 2.2rem;min-height:min(74vw,440px)}
-.duo .circle{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);
-  width:min(96%,430px);aspect-ratio:1;border-radius:50%;background:var(--brand);z-index:0;
+.duo .circle{position:absolute;left:34%;top:52%;transform:translate(-50%,-50%);
+  width:min(86%,370px);aspect-ratio:1;border-radius:50%;background:var(--brand);z-index:0;
   animation:respira 9s ease-in-out infinite}
 @keyframes respira{0%,100%{transform:translate(-50%,-50%) scale(1)}50%{transform:translate(-50%,-50%) scale(1.045)}}
 @media (prefers-reduced-motion:reduce){.duo .circle{animation:none}}
-.duo .alin{position:relative;z-index:1;margin:0;width:min(86%,392px);margin-left:auto;margin-right:0}
-.duo .alin img{display:block;width:100%;height:auto;
-  filter:drop-shadow(0 26px 30px rgba(22,21,27,.22))}
-.duo .alin figcaption{position:absolute;right:-3%;bottom:18%;z-index:3;background:var(--paper-2);
-  border:1px solid var(--line);border-radius:var(--r-sm);padding:.5rem .75rem;
-  box-shadow:0 14px 28px -20px rgba(22,21,27,.6)}
-.duo .alin b{display:block;font-family:Poppins,sans-serif;font-weight:700;font-size:.74rem;
+.duo .alin{position:relative;z-index:1;margin:0 0 0 auto;width:min(84%,382px);
+  background:#fff;padding:11px 11px 0;border-radius:5px;transform:rotate(-2.2deg);
+  box-shadow:0 28px 50px -26px rgba(22,21,27,.55),0 3px 8px rgba(22,21,27,.14)}
+.duo .alin img{display:block;width:100%;height:auto;border-radius:2px}
+.duo .alin figcaption{padding:.72rem .2rem .8rem}
+.duo .alin b{display:block;font-family:Poppins,sans-serif;font-weight:700;font-size:.82rem;
   color:var(--ink);line-height:1.2}
-.duo .alin span{display:block;font-family:Poppins,sans-serif;font-size:.54rem;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--ink-3);margin-top:.15rem}
-.duo .book{position:absolute;left:0;bottom:0;z-index:2;width:min(38%,168px);aspect-ratio:1/1.414;
+.duo .alin span{display:block;font-family:Poppins,sans-serif;font-size:.56rem;letter-spacing:.15em;
+  text-transform:uppercase;color:var(--ink-3);margin-top:.2rem}
+.duo .book{position:absolute;left:-5%;bottom:17%;z-index:3;width:min(30%,132px);aspect-ratio:1/1.414;
   transform-style:preserve-3d;
   filter:drop-shadow(0 24px 34px rgba(22,21,27,.3)) drop-shadow(0 4px 8px rgba(22,21,27,.14))}
 .duo .book .b3{transform:rotateY(19deg) rotateX(2deg) rotate(-5deg)}
-.duo .book-chip{left:50%;bottom:-1.5rem;font-size:.5rem;letter-spacing:.14em;padding:.34rem .6rem}
+.duo .book-chip{left:50%;bottom:-1.35rem;font-size:.5rem;letter-spacing:.14em;padding:.34rem .6rem}
 @media (max-width:920px){
   #hero{padding-top:1.6rem}
   .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0}
@@ -635,15 +634,15 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
   .cota{order:3;margin-top:.8rem}.hero-sub{order:4;margin-top:1rem}
   .duo{order:5;margin:.9rem 0 0;padding:0;min-height:0}
   .hero-cta{order:6;margin-top:1rem}.hero-autori{order:7;margin-top:1.1rem}
-  .duo .alin{width:min(66%,268px);margin-right:6%}
-  .duo .circle{width:min(80%,330px)}
-  .duo .book{width:min(32%,124px);left:2%}
-  .duo .alin figcaption{right:0;bottom:12%;padding:.42rem .6rem}
-  .duo .alin b{font-size:.68rem}.duo .alin span{font-size:.5rem}
+  .duo .alin{width:min(68%,272px);margin-right:5%}
+  .duo .circle{width:min(72%,300px);left:30%}
+  .duo .book{width:min(26%,100px);left:1%;bottom:17%}
+  .duo .alin figcaption{padding:.55rem .15rem .62rem}
+  .duo .alin b{font-size:.74rem}.duo .alin span{font-size:.52rem}
   .duo .book-chip{display:none}}
 @media (max-width:560px){
-  .duo .alin{width:min(62%,215px)}
-  .duo .book{width:min(33%,104px)}
+  .duo .alin{width:min(64%,218px)}
+  .duo .book{width:min(27%,84px)}
   .duo .circle{width:min(78%,270px)}}
 
 /* ---------- secțiunea auditului ---------- */
@@ -704,8 +703,9 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
 .vh-05 .b2{background:transparent;color:var(--ink);border-radius:999px}
 .vh-05 .collage{position:relative;aspect-ratio:1/1.06}
 .vh-05 .collage img{display:block}
-.vh-05 .alin{position:absolute;inset:auto 6% 0 6%;z-index:3}
-.vh-05 .alin img{width:100%;height:auto;filter:drop-shadow(0 20px 0 rgba(20,15,12,.12))}
+.vh-05 .alin{position:absolute;inset:auto 8% 2% 8%;z-index:3;background:#fff;border:3px solid var(--ink);
+  padding:9px;box-shadow:10px 10px 0 var(--ink);rotate:-1.6deg}
+.vh-05 .alin img{display:block;width:100%;height:auto}
 .vh-05 .frame{position:absolute;border:3px solid var(--ink);background:#fff;padding:6px;z-index:4;
   box-shadow:8px 8px 0 rgba(20,15,12,.22)}
 .vh-05 .f1{width:36%;left:-4%;top:8%;rotate:-6deg}
@@ -767,7 +767,7 @@ footer{border-top:1px solid var(--line);padding-block:2.8rem 5rem;font-size:.9re
       <span class="disc">20<br>MIN</span>
       <div class="frame f1"><img src="https://planificator.inhabitstudio.ro/assets/img/foaie-05.webp" alt="Pagină din Planificator"></div>
       <div class="frame f2"><img src="https://planificator.inhabitstudio.ro/assets/img/coperta.webp" alt="Planificatorul Casei Tale"></div>
-      <figure class="alin" style="margin:0"><img src="../assets/alin-cut.webp" alt="arh. Alin George Ionescu"></figure>
+      <figure class="alin" style="margin:0"><img src="../assets/alin-hero.webp" alt="arh. Alin George Ionescu"></figure>
     </div>
   </div>
 </section>
